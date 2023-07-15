@@ -72,20 +72,20 @@ function createNav() {
         },
         {
           text: '项目源码',
-          link: 'https://gitee.com/kevin_chou/qdpz',
+          link: 'https://gitee.com/echoyuyu/song',
         },
         {
           text: '文档源码',
-          link: 'https://gitee.com/kevin_chou/qdpz-docs',
+          link: 'http://echoyuyu.gitee.io/so',
         },
 		{
 		  text: '点赞支持',
-		  link: 'https://gitee.com/kevin_chou/qdpz/stargazers',
+		  link: 'https://gitee.com/echoyuyu/song/stargazers',
 		}
       ],
     },
     {
-      text: '赞助',
+      text: '文章',
       link: '/other/donate',
     },
   ];
