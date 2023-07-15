@@ -1,0 +1,1 @@
+import{o as a,c as e,a as n}from"./app.3e2ee015.js";const s='{"title":"宋承昊的博客-文档","description":"","frontmatter":{},"headers":[{"level":2,"title":"如何本地开发","slug":"如何本地开发"}],"relativePath":"README.md","lastUpdated":1689321140577}',t={},r=n('',13);t.render=function(n,s,t,i,h,o){return a(),e("div",null,[r])};export default t;export{s as __pageData};
