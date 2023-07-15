@@ -4,7 +4,7 @@
  */
 module.exports = {
 // base: "./",
-  base: "/song-chenghaos-blog/",
+  base: "/so/",
   title: '宋承昊的博客',
   lang: 'zh-CN',
   // base:'/proj/qdpz-docs/',

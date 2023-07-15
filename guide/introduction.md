@@ -27,40 +27,7 @@
 
 [宋承昊的博客](https://gitee.com/kevin_chou/qdpz) 是一个基于 [Vue](https://github.com/vuejs/vue-next)、[uniApp](https://uniapp.dcloud.io/)、 [ColorUi](http://demo.color-ui.com/)、[uView](https://www.uviewui.com/) 的web移动端解决方案，它使用了最新的前端技术栈，完美支持微信小程序，包含功能：自定义TabBar与顶部、地图轨迹回放、电子签名、图片编辑器、自定义相机/键盘、拍照图片水印、在线答题、证件识别、周边定位查询、文档预览、各种图表、行政区域、海报生成器、视频播放、主题切换、时间轴、瀑布流、排行榜、课程表、渐变动画、加载动画、请求封装等～ 它可以帮助你快速搭建移动端项目，该项目使用最新的前端技术栈，相信不管是从新技术使用还是其他方面，都能帮助到你。
 
-## 项目体验
-<p align="center">
-	<img src="https://cdn.zhoukaiwen.com/qdpz_ewm.png" width="70%" />
-</p>
 
-## 部分截图
-<p align="center">
-	<img src="https://cdn.zhoukaiwen.com/FotoJet0.jpg" width="80%" />
-</p>
-<p align="center">
-	<img src="https://cdn.zhoukaiwen.com/FotoJet2.png" width="50%" />
-	<img src="https://zhoukaiwen.com/img/Design/app/FotoJet1.jpg" width="50%" />
-</p>
-<p align="center">
-	<img src="https://cdn.zhoukaiwen.com/FotoJet3.png" width="50%" />
-	<img src="https://cdn.zhoukaiwen.com/FotoJet4.png" width="50%" />
-</p>
-<p align="center">
-	<img src="https://zhoukaiwen.com/img/Design/app/FotoJet6.jpg" width="50%" />
-	<img src="https://zhoukaiwen.com/img/Design/app/FotoJet7.jpg" width="50%" />
-</p>
-<p align="center">
-	<img src="https://cdn.zhoukaiwen.com/FotoJet5.png" width="50%" />
-	<img src="https://zhoukaiwen.com/img/Design/app/FotoJet9.jpg" width="50%" />
-</p>
-<p align="center">
-<img src="https://zhoukaiwen.com/img/Design/app/FotoJet8.jpg" width="50%" />
-<img src="https://zhoukaiwen.com/img/Design/app/FotoJet12.jpg" width="50%" />
-</p>
-<p align="center">
-<img src="https://zhoukaiwen.com/img/Design/app/FotoJet13.jpg" width="50%" />
-<img src="https://cdn.zhoukaiwen.com/FotoJet13.jpg" width="50%" />
-<img src="https://zhoukaiwen.com/img/Design/app/FotoJet11.jpg" width="50%" />
-</p>
 
 ## 目录结构
 ```                
@@ -144,7 +111,7 @@
 
 ## 文档
 
-- 中文文档地址为 [宋承昊的博客·官网](https://gitee.com/kevin_chou/qdpz-docs)，采用 Vitepress 开发。如发现文档有误，欢迎提 pr 帮助我们改进。
+- 中文文档地址为 [宋承昊的博客·官网](http://echoyuyu.gitee.io/so)，采用 Vitepress 开发。如发现文档有误，欢迎提 pr 帮助我们改进。
 
 ### 本地运行文档
 
@@ -152,7 +119,7 @@
 
 ```bash
 # 拉取代码
-git clone https://gitee.com/kevin_chou/qdpz.git
+git clone https://gitee.com/echoyuyu/song.git
 
 # 进入项目目录
 cd qdpz-docs
@@ -194,4 +161,4 @@ yarn dev
 - 如果你想加入我们，可以多提供一些好的建议或者提交 pr，我们会根据你的活跃度邀请你加入。
 - 加入技术交流群，请备注信息:「宋承昊的博客」，群聊已加入 图鸟-可我会像、TopicQ作者等等前后端全栈大佬
 
-
+<!-- <img src="https://zhoukaiwen.com/img/qdpz/wxq.png" width="45%" /> -->

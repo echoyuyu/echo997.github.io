@@ -5,7 +5,7 @@ actionText: 快速开始 →
 actionLink: /guide/introduction
 
 altActionText: 下载源码
-altActionLink: https://gitee.com/kevin_chou/qdpz
+altActionLink: https://gitee.com/echoyuyu/song.git
 
 features:
   - title: 💡 多端打包
