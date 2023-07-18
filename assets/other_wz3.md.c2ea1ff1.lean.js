@@ -1,0 +1,1 @@
+import{o as t,c as e,a}from"./app.9164b814.js";const i='{"title":"git官方文档","description":"","frontmatter":{},"headers":[{"level":2,"title":"git官方文档","slug":"git官方文档"}],"relativePath":"other/wz3.md","lastUpdated":1689669989806}',r={},l=a('',3);r.render=function(a,i,r,s,o,c){return t(),e("div",null,[l])};export default r;export{i as __pageData};
