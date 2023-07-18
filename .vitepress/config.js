@@ -97,7 +97,7 @@ function createNav() {
           link: '/other/wz1',
         },
         {
-          text: 'git不上传文件设置',
+          text: 'git不上传文件设置笔记',
           link: '/other/wz2',
         }
       ],
