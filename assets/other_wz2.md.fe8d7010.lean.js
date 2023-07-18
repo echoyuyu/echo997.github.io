@@ -1,0 +1,1 @@
+import{o as t,c as i,a as e}from"./app.17fe7f34.js";const p='{"title":"git忽略文件上传","description":"","frontmatter":{},"headers":[{"level":2,"title":"git忽略文件上传","slug":"git忽略文件上传"}],"relativePath":"other/wz2.md","lastUpdated":1689665200680}',a={},s=e('',3);a.render=function(e,p,a,o,r,c){return t(),i("div",null,[s])};export default a;export{p as __pageData};

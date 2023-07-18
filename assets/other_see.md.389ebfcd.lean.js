@@ -1,0 +1,1 @@
+import{o as e,c as t,a}from"./app.17fe7f34.js";const r='{"title":"项目体验","description":"","frontmatter":{},"headers":[{"level":2,"title":"项目体验","slug":"项目体验"}],"relativePath":"other/see.md","lastUpdated":1665484369000}',s={},i=a('',3);s.render=function(a,r,s,d,o,l){return e(),t("div",null,[i])};export default s;export{r as __pageData};
