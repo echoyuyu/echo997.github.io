@@ -1,0 +1,1 @@
+import{o as e,c as t,a as r}from"./app.9164b814.js";const a='{"title":"友情链接","description":"","frontmatter":{},"headers":[{"level":2,"title":"友情链接","slug":"友情链接"}],"relativePath":"other/see.md","lastUpdated":1689672119820}',i={},o=r('',3);i.render=function(r,a,i,s,l,n){return e(),t("div",null,[o])};export default i;export{a as __pageData};
