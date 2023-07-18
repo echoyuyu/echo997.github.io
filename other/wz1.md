@@ -3,6 +3,8 @@
 :::
 ## fastadmin使用
 <!-- <img class="imgBox" src="https://cdn.zhoukaiwen.com/zanshang001519.jpg"/> -->
+
+::: tip
 1,框架目录介绍
 Application：用于存放网站的文件夹
 
@@ -417,6 +419,7 @@ use  空间\空间\空间\元素  as  别名;
 ü 通过“非限定名称”方式访问一个函数或常量元素首先会在本身空间获得，如果没有再去公共空间获取
 
 ü 通过“非限定名称”访问访问一个类元素  ，则本身空间必须存在该类，否则报错
+:::
 <style>
 	@media (min-width: 1024px) {
 		.imgBox {

@@ -85,8 +85,22 @@ function createNav() {
       ],
     },
     {
-      text: '文章',
+      text: '赞助',
       link: '/other/donate',
+    },
+    {
+      text: '文献',
+      items: 
+      [
+        {
+          text: 'laravel基础使用笔记',
+          link: '/other/wz1',
+        },
+        {
+          text: 'git不上传文件设置',
+          link: '/other/wz2',
+        }
+      ],
     },
   ];
 }
