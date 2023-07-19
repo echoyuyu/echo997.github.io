@@ -1,1 +1,0 @@
-import{o as t,c as e,a as i}from"./app.73efe31b.js";const p='{"title":"git忽略文件上传 笔记","description":"","frontmatter":{},"headers":[{"level":2,"title":"git忽略文件上传 笔记","slug":"git忽略文件上传-笔记"}],"relativePath":"other/wz2.md","lastUpdated":1689665502079}',a={},s=i('',3);a.render=function(i,p,a,o,r,c){return t(),e("div",null,[s])};export default a;export{p as __pageData};
