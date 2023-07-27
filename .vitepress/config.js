@@ -11,8 +11,8 @@ module.exports = {
   description: '一个开箱即用web移动端组件',
   head: createHead(),
   themeConfig: {
-    repo: 'jekip/naive-ui-admin',
-    docsRepo: 'jekip/naive-ui-admin-docs',
+    repo: 'echoyuyu',
+    docsRepo: 'echoyuyu',
     logo: '/logo.png',
     docsBranch: 'main',
     editLinks: true,
@@ -64,18 +64,18 @@ function createNav() {
       link: '/components/mapLocus',
     },
     {
-      text: '相关链接',
+      text: '友情链接',
       items: [
         {
-          text: '在线预览',
+          text: '友情链接',
           link: '/other/see',
         },
         {
-          text: '项目源码',
-          link: 'https://gitee.com/echoyuyu/song',
+          text: '我的简历',
+          link: 'https://echoyuyu.github.io/',
         },
         {
-          text: '文档源码',
+          text: '项目源码',
           link: 'http://echoyuyu.gitee.io/so',
         },
 		{
@@ -91,7 +91,15 @@ function createNav() {
     {
       text: '文献',
       items: 
-      [
+      [    
+        {
+        text: 'fetch请求',
+        link: '/other/wz4',
+        },
+        {
+          text: '原生html使用vue',
+          link: '/other/wz3',
+        },
         {
           text: 'laravel基础使用笔记',
           link: '/other/wz1',
