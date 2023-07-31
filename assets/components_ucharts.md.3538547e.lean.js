@@ -1,0 +1,1 @@
+import{o as t,c as o,a as e}from"./app.c0f6be3a.js";const u='{"title":"form表单中有bootstrap-switch时怎么提交表单,消失的提交参数","description":"","frontmatter":{},"relativePath":"components/ucharts.md","lastUpdated":1690790830862}',n={},s=e('',11);n.render=function(e,u,n,a,i,c){return t(),o("div",null,[s])};export default n;export{u as __pageData};
