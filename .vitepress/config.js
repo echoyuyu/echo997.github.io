@@ -117,10 +117,10 @@ function createSidebar() {
   return {
     '/components/': [
       {
-        text: '常用组件',
+        text: 'laravel功能',
         children: [
           {
-            text: '轨迹回放',
+            text: '发邮件',
             link: '/components/mapLocus',
           },{
             text: '图表展示',

@@ -1,142 +1,57 @@
-# 图表展示
-基于 `uCharts` 组件进行整合的页面，支持H5、APP、小程序（微信/支付宝/百度/头条/QQ/360）
+# form表单中有bootstrap-switch时怎么提交表单,消失的提交参数
 
-## 官方体验
+form表单中有bootstrap-switch时怎么提交表单
+由于有bootstrapSwitch开关控件是一个checkbox，就会导致在提交表单时如果没有被选中（开关打开），则向后台提交时会缺失该input对应的参数。
 
-::: tip 温馨提醒
-一套代码编到7个平台，依次扫描二维码，亲自体验uCharts图表跨平台效果！IOS因demo比较简单无法上架，请自行编译
-:::
-<img src="https://box.kancloud.cn/58092090f2bccc6871ca54dbec268811_654x479.png" width="70%" />
+ ::: warning 解决方法：
+　　在开关的input标签下方增加一个hidden的input标签。初始化开关时默认打开，将hidden的input设置为disabled。如果切换为关闭，则将hidden的input中value属性值设置为2，同时取消disabled属性。
+ :::
 
-## 快速上手
+前端HTML代码
+
+复制代码
 ::: warning 注意事项
-注意前提条件【版本要求：HBuilderX 3.1.0+】
+```
+<div class="form-group">
+    <label for="firstname" class="col-sm-3 control-label">是否空闲</label>
+    <div class="col-sm-7">
+        {#  为了解决checkbox不选中时不会传递该参数，每一个checkbox配一个hidden，当checkbox没选择时，设置hidden的值；当checkbox选择时，disable那个hidden #}
+        <input type="checkbox" class="form-control" id="status" name="status" checked value="1">
+        <input type="hidden" class="form-control" id="status2" name="status" disabled="disabled">
+    </div>
+</div>
+```
 :::
- 1. 插件市场点击右侧绿色按钮【使用HBuilderX导入插件】，或者【使用HBuilderX导入示例项目】查看完整示例工程
- 2. 依赖uniapp的vue-cli项目：请将uni-modules目录复制到src目录，即src/uni_modules。（请升级uniapp依赖为最新版本）
- 3. 页面中直接按下面用法直接调用即可，无需在页面中注册组件qiun-data-charts
- 4. 注意父元素class='charts-box'这个样式需要有宽高
+复制代码
+注意：两个input的id值不一样
 
+js代码
 
-## 基本用法
-
- - template代码：[（建议使用在线工具生成）](https://demo.ucharts.cn/#/)
-
-```vue
-<view class="charts-box">
-    <qiun-data-charts type="column" :chartData="chartData" />
-</view>
+复制代码
+    // 新增时设置状态开关按钮样式
+    ```
+    $("#status").bootstrapSwitch({
+        onText: "启用",      // 设置ON文本  
+        offText: "禁用",    // 设置OFF文本  
+        onColor: "success",// 设置ON文本颜色(info/success/warning/danger/primary)  
+        offColor: "danger",  // 设置OFF文本颜色 (info/success/warning/danger/primary)  
+        size: "small",    // 设置控件大小,从小到大  (mini/small/normal/large)
+        onSwitchChange: function (event, state) {
+            console.log(event, state)
+            //监听switch change事件，可以根据状态把相应的业务逻辑代码写在这里
+            let status2Obj = document.getElementById("status2")
+            if (state == true) {
+                // 如果开关打开，则将隐藏的input设置为失效
+                status2Obj.setAttribute("disabled", "disabled")
+                // 给checkbox的input框value值设为1
+                $(this).val("1");
+            } else {
+                // 如果开关为关闭状态，checkbox为非选中状态，此时序列化form表单时缺少input对应的参数，所以要设置隐藏的的input属性
+                // 设置type="hidden"的input标签的value="2",用来向后端传递
+                status2Obj.setAttribute("value", "2")
+                // 移除disabled属性，否则该input不可用，即不能向后端传递参数
+                status2Obj.removeAttribute("disabled")
+            }
+        }
+    });
 ```
- - 标准数据格式1：（折线图、柱状图、区域图等需要categories的直角坐标系图表类型）
- 
-```json
-chartData:{
-  categories: ["2016", "2017", "2018", "2019", "2020", "2021"],
-  series: [{
-    name: "目标值",
-    data: [35, 36, 31, 33, 13, 34]
-  }, {
-    name: "完成量",
-    data: [18, 27, 21, 24, 6, 28]
-  }]
-}
-```
-
- - 标准数据格式2：（饼图、圆环图、漏斗图等不需要categories的图表类型）
- ```json
- chartData:{
-   series: [{
-     data: [
-       {
-         name: "一班",
-         value: 50
-       }, {
-         name: "二班",
-         value: 30
-       }, {
-         name: "三班",
-         value: 20
-       }, {
-         name: "四班",
-         value: 18
-       }, {
-         name: "五班",
-         value: 8
-       }
-     ]
-   }]
- }
- ```
-注：其他特殊图表类型，请参考mockdata文件夹下的数据格式，v2.0版本的uCharts已兼容ECharts的数据格式，v2.0版本仍然支持v1.0版本的数据格式。
-
-
-### localdata数据渲染用法
-- 使用localdata数据格式渲染图表的优势：数据结构简单，无需自行拼接chartData的categories及series，从后端拿回的数据简单处理即可生成图表。
-- localdata数据的缺点：并不是所有的图表类型均可通过localdata渲染图表，例如混合图，组件并不能识别哪个series分组需要渲染成折线还是柱状图，涉及到复杂的图表，仍需要由chartData传入。
-
-- template代码：[（建议使用在线工具生成）](https://demo.ucharts.cn/#/)
-
-```vue
-<view class="charts-box">
-    <qiun-data-charts type="column" :localdata="localdata" />
-</view>
-```
- - 标准数据格式1：（折线图、柱状图、区域图等需要categories的直角坐标系图表类型）
- 
-其中value代表数据的数值，text代表X轴的categories数据点，group代表series分组的类型名称即series[i].name。
-```json
-localdata:[
-  {value:35, text:"2016", group:"目标值"},
-  {value:18, text:"2016", group:"完成量"},
-  {value:36, text:"2017", group:"目标值"},
-  {value:27, text:"2017", group:"完成量"},
-  {value:31, text:"2018", group:"目标值"},
-  {value:21, text:"2018", group:"完成量"},
-  {value:33, text:"2019", group:"目标值"},
-  {value:24, text:"2019", group:"完成量"},
-  {value:13, text:"2020", group:"目标值"},
-  {value:6, text:"2020", group:"完成量"},
-  {value:34, text:"2021", group:"目标值"},
-  {value:28, text:"2021", group:"完成量"}
-]
-```
-
- - 标准数据格式2：（饼图、圆环图、漏斗图等不需要categories的图表类型）
-
-其中value代表数据的数值，text代表value数值对应的描述。
-```json
-localdata:[
-  {value:50, text:"一班"},
-  {value:30, text:"二班"},
-  {value:20, text:"三班"},
-  {value:18, text:"四班"},
-  {value:8, text:"五班"},
-]
-```
-注意，localdata的数据格式必需要符合datacom组件规范[【详见datacom组件】](https://uniapp.dcloud.io/component/datacom?id=mixindatacom)。
-
-
-## 组件事件/方法
-
-| 事件名             | 说明                                 |
-| ---------------- | ----------------------------------- |
-| @complete     | 图表渲染完成事件，渲染完成会返回图表实例{complete: true, id:"xxxxx"(canvasId), type:"complete"}。可以引入config-ucharts.js/config-echarts.js来根据返回的id，调用uCharts或者ECharts实例的相关方法，详见other.vue其他图表高级应用。               |
-| @getIndex  | 获取点击数据索引，点击后返回图表索引currentIndex，图例索引（仅uCharts）legendIndex，等信息。返回数据：{type: "getIndex", currentIndex: 3, legendIndex: -1, id:"xxxxx"(canvasId), event: {x: 100, y: 100}（点击坐标值）}             |
-| @error  | 当组件发生错误时会触发该事件。返回数据：返回数据：{type:"error",errorShow:true/false(组件props中的errorShow状态值) , msg:"错误消息xxxx", id: "xxxxx"(canvasId)}             |
-| @getTouchStart  | （仅uCharts）拖动开始监听事件。返回数据：{type:"touchStart",event:{x: 100, y: 100}（点击坐标值）,id:"xxxxx"(canvasId)}             |
-| @getTouchMove  | （仅uCharts）拖动中监听事件。返回数据：{type:"touchMove",event:{x: 100, y: 100}（点击坐标值）,id:"xxxxx"(canvasId)}             |
-| @getTouchEnd  | （仅uCharts）拖动结束监听事件。返回数据：{type:"touchEnd",event:{x: 100, y: 100}（点击坐标值）,id:"xxxxx"(canvasId)}             |
-| @scrollLeft  | （仅uCharts）开启滚动条后，滚动条到最左侧触发的事件，用于动态打点，需要自行编写防抖方法。返回数据：{type:"scrollLeft", scrollLeft: true, id: "xxxxx"(canvasId)}             |
-| @scrollRight  | （仅uCharts）开启滚动条后，滚动条到最右侧触发的事件，用于动态打点，需要自行编写防抖方法。返回数据：返回数据：{type:"scrollRight", scrollRight: true, id: "xxxxx"(canvasId)}             |
-
-## 相关链接
- - [DCloud插件市场地址](https://ext.dcloud.net.cn/plugin?id=271)
- - [uCharts官网](https://www.ucharts.cn/)
- - [uCharts在线生成工具](http://demo.ucharts.cn/) （注：v2.0版本后将不提供配置手册，请通过在线生成工具生成图表配置）
- - [uCharts码云开源托管地址](https://gitee.com/uCharts/uCharts)
- - [uCharts基础库更新记录](https://gitee.com/uCharts/uCharts/wikis/%E6%9B%B4%E6%96%B0%E8%AE%B0%E5%BD%95?sort_id=1535998)
- - [uCharts改造教程](https://gitee.com/uCharts/uCharts/wikis/%E6%94%B9%E9%80%A0uCharts%E6%89%93%E9%80%A0%E4%B8%93%E5%B1%9E%E5%9B%BE%E8%A1%A8?sort_id=1535997)
- - [图表组件在项目中的应用 UReport数据报表](https://ext.dcloud.net.cn/plugin?id=4651)
- - [ECharts官网](https://echarts.apache.org/zh/index.html)
- - [ECharts配置手册](https://echarts.apache.org/zh/option.html)
- - [`wkiwi` 提供的w-loading组件地址](https://ext.dcloud.net.cn/plugin?id=504)
