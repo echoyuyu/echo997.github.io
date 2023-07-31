@@ -1,0 +1,1 @@
+import{o as t,c as e,a}from"./app.a5726150.js";const n='{"title":"fetch请求 笔记","description":"","frontmatter":{},"headers":[{"level":2,"title":"fetch请求 笔记","slug":"fetch请求-笔记"}],"relativePath":"other/wz4.md","lastUpdated":1690504743803}',i={},l=a('',5);i.render=function(a,n,i,o,p,r){return t(),e("div",null,[l])};export default i;export{n as __pageData};
