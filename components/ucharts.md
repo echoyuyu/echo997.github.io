@@ -25,11 +25,12 @@ form表单中有bootstrap-switch时怎么提交表单
 复制代码
 注意：两个input的id值不一样
 
-js代码
 
+::: warning 注意事项
+```
+ js代码
 复制代码
     // 新增时设置状态开关按钮样式
-    ```
     $("#status").bootstrapSwitch({
         onText: "启用",      // 设置ON文本  
         offText: "禁用",    // 设置OFF文本  
@@ -55,3 +56,4 @@ js代码
         }
     });
 ```
+:::

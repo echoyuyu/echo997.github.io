@@ -101,7 +101,7 @@ function createNav() {
           link: '/other/wz3',
         },
         {
-          text: 'laravel基础使用笔记',
+          text: 'thinkphp基础使用笔记',
           link: '/other/wz1',
         },
         {
@@ -123,53 +123,53 @@ function createSidebar() {
             text: '发邮件',
             link: '/components/mapLocus',
           },{
-            text: '图表展示',
+            text: 'bootstrap-switch提交表单没值',
             link: '/components/ucharts',
           } ,
           {
-            text: '自定义相机',
+            text: '492 每个接口都报错',
             link: '/components/camera',
           },
-          {
-            text: '聊天室',
-            link: '/components/chat',
-          },
-          {
-            text: '自定义键盘',
-            link: '/components/keyboard',
-          }
+          // {
+          //   text: '聊天室',
+          //   link: '/components/chat',
+          // },
+          // {
+          //   text: '自定义键盘',
+          //   link: '/components/keyboard',
+          // }
         ],
       },
-	  {
-	    text: '样式组件',
-	    children: [
-	      {
-	        text: '证件识别',
-	        link: '/components/cssDiscern',
-	      },
-		  {
-		    text: '排行榜',
-		    link: '/components/cssRankingList',
-		  },
-		  {
-		    text: '登录合集',
-		    link: '/components/cssLogin',
-		  }
-	    ],
-	  },
-	  {
-	    text: '付费组件',
-	    children: [
-	      {
-	        text: '智能抠图',
-	        link: '/components/pay_matting',
-	      },
-		  {
-		    text: '海报编辑器',
-		    link: '/components/pay_poster',
-		  }
-	    ],
-	  },
+	  // {
+	  //   text: '样式组件',
+	  //   children: [
+	  //     {
+	  //       text: '证件识别',
+	  //       link: '/components/cssDiscern',
+	  //     },
+		//   {
+		//     text: '排行榜',
+		//     link: '/components/cssRankingList',
+		//   },
+		//   {
+		//     text: '登录合集',
+		//     link: '/components/cssLogin',
+		//   }
+	  //   ],
+	  // },
+	  // {
+	  //   text: '付费组件',
+	  //   children: [
+	  //     {
+	  //       text: '智能抠图',
+	  //       link: '/components/pay_matting',
+	  //     },
+		//   {
+		//     text: '海报编辑器',
+		//     link: '/components/pay_poster',
+		//   }
+	  //   ],
+	  // },
     ],
     '/': [
       {
