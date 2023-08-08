@@ -140,23 +140,23 @@ function createSidebar() {
           // }
         ],
       },
-	  // {
-	  //   text: '样式组件',
-	  //   children: [
-	  //     {
-	  //       text: '证件识别',
-	  //       link: '/components/cssDiscern',
-	  //     },
-		//   {
-		//     text: '排行榜',
-		//     link: '/components/cssRankingList',
-		//   },
-		//   {
-		//     text: '登录合集',
-		//     link: '/components/cssLogin',
-		//   }
-	  //   ],
-	  // },
+	  {
+	    text: '样式组件',
+	    children: [
+	      {
+	        text: '证件识别',
+	        link: '/components/cssDiscern',
+	      },
+		  {
+		    text: '排行榜',
+		    link: '/components/cssRankingList',
+		  },
+		  {
+		    text: '登录合集',
+		    link: '/components/cssLogin',
+		  }
+	    ],
+	  },
 	  // {
 	  //   text: '付费组件',
 	  //   children: [
