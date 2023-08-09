@@ -1,1 +1,0 @@
-import{o as t,c as e,a as s}from"./app.0041f83a.js";const l='{"title":"html js原生使用vue 笔记","description":"","frontmatter":{},"headers":[{"level":2,"title":"html js原生使用vue 笔记","slug":"html-js原生使用vue-笔记"}],"relativePath":"other/wz3.md","lastUpdated":1690449957624}',a={},c=s('',5);a.render=function(s,l,a,p,d,o){return t(),e("div",null,[c])};export default a;export{l as __pageData};
