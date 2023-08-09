@@ -141,20 +141,20 @@ function createSidebar() {
         ],
       },
 	  {
-	    text: '样式组件',
+	    text: '日记本',
 	    children: [
 	      {
-	        text: '证件识别',
+	        text: '控制',
 	        link: '/components/cssDiscern',
 	      },
-		  {
-		    text: '排行榜',
-		    link: '/components/cssRankingList',
-		  },
-		  {
-		    text: '登录合集',
-		    link: '/components/cssLogin',
-		  }
+		  // {
+		  //   text: '排行榜',
+		  //   link: '/components/cssRankingList',
+		  // },
+		  // {
+		  //   text: '登录合集',
+		  //   link: '/components/cssLogin',
+		  // }
 	    ],
 	  },
 	  // {
