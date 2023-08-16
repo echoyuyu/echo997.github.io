@@ -92,22 +92,11 @@ function createNav() {
       text: '文献',
       items: 
       [    
+
         {
-        text: 'fetch请求',
-        link: '/other/wz4',
-        },
-        {
-          text: '原生html使用vue',
-          link: '/other/wz3',
-        },
-        {
-          text: 'thinkphp基础使用笔记',
-          link: '/other/wz1',
-        },
-        {
-          text: 'git不上传文件设置笔记',
-          link: '/other/wz2',
-        }
+	        text: '控制',
+	        link: '/components/cssDiscern',
+	      },
       ],
     },
   ];
@@ -130,6 +119,14 @@ function createSidebar() {
             text: '492 每个接口都报错',
             link: '/components/camera',
           },
+          {
+            text: 'thinkphp基础使用笔记',
+            link: '/other/wz1',
+          },
+          {
+            text: 'git不上传文件设置笔记',
+            link: '/other/wz2',
+          },
           // {
           //   text: '聊天室',
           //   link: '/components/chat',
@@ -141,12 +138,17 @@ function createSidebar() {
         ],
       },
 	  {
-	    text: '日记本',
+	    text: '前端',
 	    children: [
-	      {
-	        text: '控制',
-	        link: '/components/cssDiscern',
-	      },
+        {
+          text: 'fetch请求',
+          link: '/other/wz4',
+          },
+          {
+            text: '原生html使用vue',
+            link: '/other/wz3',
+          },
+          
 		  // {
 		  //   text: '排行榜',
 		  //   link: '/components/cssRankingList',
@@ -157,19 +159,19 @@ function createSidebar() {
 		  // }
 	    ],
 	  },
-	  // {
-	  //   text: '付费组件',
-	  //   children: [
-	  //     {
-	  //       text: '智能抠图',
-	  //       link: '/components/pay_matting',
-	  //     },
-		//   {
-		//     text: '海报编辑器',
-		//     link: '/components/pay_poster',
-		//   }
-	  //   ],
-	  // },
+	  {
+	    text: '工具报错',
+	    children: [
+	      {
+	        text: '宝塔报错',
+	        link: '/components/pay_matting',
+	      },
+		  {
+		    text: '报错12030',
+		    link: '/components/pay_poster',
+		  }
+	    ],
+	  },
     ],
     '/': [
       {
