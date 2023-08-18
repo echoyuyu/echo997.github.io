@@ -1,5 +1,5 @@
 # 问题
-:::
+::: warning 
 问题：
 
 宝塔7.8 在windows 安装登录账号后，提示要绑定手机，输入正确的手机和密码后，一直提示： DLL load failed while importing panelAut 错误参数
