@@ -160,7 +160,7 @@ const pageClasses = computed(() => {
   return [
     {
       'no-navbar': !showNavbar.value,
-      'sidebar-open': openSideBar.value,
+      'sidebar-open': openSideBar.value, 
       'no-sidebar': !showSidebar.value
     }
   ]

@@ -65,6 +65,7 @@ function createNav() {
     },
     {
       text: '友情链接',
+      
       items: [
         {
           text: '友情链接',
@@ -97,6 +98,10 @@ function createNav() {
 	        text: '控制',
 	        link: '/components/cssDiscern',
 	      },
+        {
+          text: '聊天室',
+          link: '/components/chat',
+        },
       ],
     },
   ];
@@ -107,6 +112,7 @@ function createSidebar() {
     '/components/': [
       {
         text: 'laravel功能',
+        collapsible:true,
         children: [
           {
             text: '发邮件',
@@ -127,10 +133,7 @@ function createSidebar() {
             text: 'git不上传文件设置笔记',
             link: '/other/wz2',
           },
-          // {
-          //   text: '聊天室',
-          //   link: '/components/chat',
-          // },
+
           // {
           //   text: '自定义键盘',
           //   link: '/components/keyboard',
@@ -139,6 +142,7 @@ function createSidebar() {
       },
 	  {
 	    text: '前端',
+      collapsible:true,
 	    children: [
         {
           text: 'fetch请求',
@@ -161,6 +165,7 @@ function createSidebar() {
 	  },
 	  {
 	    text: '工具报错',
+      collapsible:true,
 	    children: [
 	      {
 	        text: '宝塔报错',
@@ -176,6 +181,7 @@ function createSidebar() {
     '/': [
       {
         text: '基础',
+        collapsible:true,
         children: [
           {
             text: '介绍',
