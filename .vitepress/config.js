@@ -99,9 +99,13 @@ function createNav() {
 	        link: '/components/cssDiscern',
 	      },
         {
-          text: '聊天室',
+          text: '会晤',
           link: '/components/chat',
         },
+                  {
+            text: '茫然',
+            link: '/other/wz1',
+          },
       ],
     },
   ];
@@ -125,14 +129,14 @@ function createSidebar() {
             text: '492 每个接口都报错',
             link: '/components/camera',
           },
-          {
-            text: 'thinkphp基础使用笔记',
-            link: '/other/wz1',
-          },
-          {
-            text: 'git不上传文件设置笔记',
-            link: '/other/wz2',
-          },
+          // {
+          //   text: 'thinkphp基础使用笔记',
+          //   link: '/other/wz1',
+          // },
+          // {
+          //   text: 'git不上传文件设置笔记',
+          //   link: '/other/wz2',
+          // },
 
           // {
           //   text: '自定义键盘',
@@ -146,11 +150,11 @@ function createSidebar() {
 	    children: [
         {
           text: 'fetch请求',
-          link: '/other/wz4',
+          link: '/components/wz4',
           },
           {
             text: '原生html使用vue',
-            link: '/other/wz3',
+            link: '/components/wz3',
           },
           
 		  // {
@@ -188,7 +192,7 @@ function createSidebar() {
             link: '/guide/introduction',
           },
           {
-            text: '开始',
+            text: '拍照',
             link: '/guide/',
           },
           {

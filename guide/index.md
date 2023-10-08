@@ -1,112 +1,44 @@
-# 开始
+# 苹果手机拍照设置
+# 2023/10/8/10.23
 
-本文会帮助你从头启动项目
+💫光圈
+光圈值以f表示，数值越小，虚化效果越大。
+iPhone的光圈大小是通过系统计算模拟的，所以在拍摄完成后，可以在相册中编辑修改光圈大小，得到满意的虚化效果。
 
-## 前言
+💫曝光补偿
+向右调整，数值增加变亮；
+向左调整，数值减小变暗。
+拍人像建议增加0.7，使皮肤更透亮一点。
 
-::: tip 关于组件
+💫色温
+向右调整，数值增加画面变黄；
+向左调整，数值减小画面变蓝。
+在iPhone的拍摄模式中选择冷色调，可以达到人像冷白皮的效果。
 
-项目虽然二次封装了一些组件，但是可能不能满足大部分的要求。所以，如果组件不满足你的要求，完全可以不用甚至删除代码自己写，不必坚持使用项目自带的组件。
+💫焦距
+iPhone13仅配置了一个广角镜头和一个标准镜头，没有长焦镜头。远距离的拍摄都是通过剪裁来完成，所以我们选择焦距的时候，不要选太大的倍数，会造成画面模糊，1.5倍左右就可以了。
 
-:::
+💫夜景模式
+最长可以选择30秒曝光，需配合三脚架使用。
 
-## 环境准备
+💫实况模式
+开启实况模式拍摄的照片，进入相册下拉实况选项，选择长曝光，可以得到一张流水拉丝的照片。
 
-本地环境建议安装 [npm](https://www.npmjs.com/)、[Node.js](http://nodejs.org/) 和 [Git](https://git-scm.com/)
+💫HDR
+在设置➡️照片中关闭HDR，可以修正iphone13人像的过度锐化，不做抠图假人。
+HDR适用于拍摄最亮和最暗部分相差特别大的环境，多用于拍摄风景。HDR开启后会连拍三张照片，分别对应欠曝光、正常曝光和过度曝光，然后把这三张图片合到一块并且突出每张照片最好的部分从而生成一张精妙绝伦的照片。
 
-::: warning 注意
+💫设置
+“格式”➡️选择“兼容性最佳”为Jpeg格式，画质比高效更好。iPhone12/13 Pro以上机型，还可以选择raw格式，无压缩更利于后期处理。
 
-- 建议安装能使您开发更方便快捷，并非必须安装（因HBuilder内包含环境编译）
+“保留设置”➡️“曝光调整”开启，始终显示曝光调整指示器。
 
-:::
+“使用调高音量建连拍”开启，方便抓拍。
 
-## 工具配置
+“网格”开启，辅助构图。
 
-如果您使用的 HBuilder 是[HBuilderX](https://www.dcloud.io/hbuilderx.html)(推荐)的话，可以安装以下工具来提高开发效率及代码格式化
+“镜像前置摄像头”开启。
 
-- [App真机运行]
-- [eslint-plugin-vue]
-- [Git插件]
-- [less插件]
-- [scss/sass编译]
-- [stylus编译]
-- [typescript语言服务]
-- [uni-app编译]
-- [uni_helpers]
-- [uni_modules插件]
-- [uniCloud本地调试运行]
-- [内置浏览器]
-- [内置终端]
+“优先快速拍摄”关闭，关闭智能调整图像质量。
 
-## 代码获取
-
-### 从 Gitee 获取代码
-
-因 github clone 代码较慢，您可以尝试用 [Gitee](https://gitee.com/kevin_chou/qdpz.git) 同步代码到自己的仓库，再 clone 下来即可。
-
-也可以通过下方地址进行 clone
-
-```bash
-git clone https://gitee.com/kevin_chou/qdpz.git
-```
-
-## 安装
-
-### 安装 Node.js
-
-如果您电脑未安装[Node.js](https://nodejs.org/en/)，请安装它。
-
-**验证**
-
-```bash
-# 出现相应npm版本即可
-npm -v
-# 出现相应node版本即可
-node -v
-
-```
-
-如果你需要同时存在多个 node 版本，可以使用 [Nvm](https://github.com/nvm-sh/nvm) 或者其他工具进行 Node.js 进行版本管理。
-
-### 安装 微信开发者工具
-如果您电脑未安装[微信开发者工具](https://developers.weixin.qq.com/miniprogram/dev/devtools/stable.html)，请安装它。
-
-接下来你可以修改代码进行业务开发了。我们内建了Mock/Json模拟数据、热更新、自定义头部/底部、全局路由、分包等各种实用的功能辅助开发，请阅读其他章节了解更多。
-
-## 目录说明
-
-```bash
-
-.
-├─colorui        		// colorui插件依赖
-├─common              	// 项目相关公共js方法
-│	├─amap-wx.js		// 高德地图依赖js
-│	├─classify.data.js	// 模拟数据
-│	├─geocode-utils.js	// 腾讯地图方法封装
-│	├─projectData.js	// 项目模拟数据
-│	├─qqmap-wx-jssdk.js	// 腾讯地图依赖js
-│	├─request.js		// 数据请求封装
-│	└─uiImg.js			// 模拟数据
-│
-├─components          	// 项目中使用到的功能封装
-├─pages      			// 页面入口文件夹
-│	├─index				// 主页4个TabBar页面
-│	├─me				// 个人中心内页面
-│	├─news				// 新闻页
-│	├─project			// 项目展示页
-│	├─design			// 设计模板 · 瀑布流
-│	├─timeline			// 时间轴
-│	└─video				// 视频播放页
-│
-├─static            	// 静态资源
-├─tn_components       	// 组件模板页面入口
-├─uview-ui				// uview-ui插件依赖
-├─App.vue				// vue项目入口文件
-├─LICENSE				// 许可证
-├─main.js				// 公共js
-├─manifest.json			// uniapp项目配置文件
-├─pages.json			// 页面路由配置页
-├─README.md				// 说明文档
-└─uni.scss				// uniapp内置的常用样式变量
-
-```
+“镜头校正”开启。
