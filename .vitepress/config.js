@@ -196,7 +196,7 @@ function createSidebar() {
             link: '/guide/',
           },
           {
-            text: '项目配置',
+            text: '支付宝黄金卖出规则',
             link: '/guide/settings',
           },
           {
